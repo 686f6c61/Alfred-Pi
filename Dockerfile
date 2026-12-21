@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:alpine
+FROM nginx/nginx-unprivileged:alpine
 # uid 101 (nginx) debe poder leer el sitio y la config: COPY corre como root.
 COPY --chown=101:101 portfolio/ /usr/share/nginx/html/
 COPY --chown=101:101 nginx.conf /etc/nginx/conf.d/default.conf
